@@ -1,0 +1,5 @@
+{
+  "name": "Copy of AI Pulse 24",
+  "description": "A real-time AI news aggregator powered by Gemini 2.5 Flash with Google Search Grounding. automatically fetches the latest global AI updates, model releases, and tech breakthroughs every 24 hours or on demand.",
+  "requestFramePermissions": []
+}
